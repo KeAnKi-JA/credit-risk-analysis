@@ -1,0 +1,7 @@
+
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+data/application_train.csv
+anaconda_projects/
+outputs/application_train_clean.csv
